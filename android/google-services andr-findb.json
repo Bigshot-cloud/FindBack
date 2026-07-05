@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213629077926",
+    "project_id": "findback-c5224",
+    "storage_bucket": "findback-c5224.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213629077926:android:804feae324b748f04aa767",
+        "android_client_info": {
+          "package_name": "com.findback.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSiSSoGjN6O3NjtOo3LHgJBvmE_kBy_v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
